@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internet Salvadoreño | Fibra Óptica Residencial y Dedicada en Santa Ana</title>
+  <meta name="description" content="Conexión de Fibra Óptica Real y Estable en Santa Ana, El Salvador. Planes residenciales de alta velocidad e internet dedicado empresarial." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0B2545',
+              primary: '#134074',
+              accent: '#0284C7',
+              soft: '#F8FAFC',
+            },
+            whatsapp: {
+              500: '#16A34A',
+              600: '#15803D',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1E293B;
+      background-color: #FFFFFF;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- 1. BARRA DE NAVEGACIÓN (HEADER) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Logo oficial -->
+        <a href="#inicio" class="flex items-center gap-3 shrink-0">
+          <img src="LOGO_page-0001.jpg" alt="Logotipo de Internet Salvadoreño" class="h-12 w-auto object-contain" />
+        </a>
+
+        <!-- Enlaces -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="#inicio" class="hover:text-brand-dark transition-colors">Inicio</a>
+          <a href="#planes" onclick="switchTab('residencial')" class="hover:text-brand-dark transition-colors">Planes Residenciales</a>
+          <a href="#planes" onclick="switchTab('dedicado')" class="hover:text-brand-dark transition-colors">Internet Dedicado</a>
+          <a href="#cobertura" class="hover:text-brand-dark transition-colors">Cobertura</a>
+          <a href="#opiniones" class="hover:text-brand-dark transition-colors">Opiniones</a>
+          <a href="#contacto" class="hover:text-brand-dark transition-colors">Contacto</a>
+        </nav>
+
+        <!-- Botón de acción rápida -->
+        <div class="flex items-center gap-3">
+          <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20deseo%20informaci%C3%B3n%20para%20contratar%20el%20servicio."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Contratar ahora</span>
+          </a>
+
+          <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 py-4 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#inicio" class="mobile-link block py-2 px-2 rounded hover:bg-slate-50">Inicio</a>
+      <a href="#planes" onclick="switchTab('residencial')" class="mobile-link block py-2 px-2 rounded hover:bg-slate-50">Planes Residenciales</a>
+      <a href="#planes" onclick="switchTab('dedicado')" class="mobile-link block py-2 px-2 rounded hover:bg-slate-50">Internet Dedicado</a>
+      <a href="#cobertura" class="mobile-link block py-2 px-2 rounded hover:bg-slate-50">Cobertura</a>
+      <a href="#opiniones" class="mobile-link block py-2 px-2 rounded hover:bg-slate-50">Opiniones</a>
+      <a href="#contacto" class="mobile-link block py-2 px-2 rounded hover:bg-slate-50">Contacto</a>
+    </div>
+  </header>
+
+  <!-- 2. SECCIÓN PRINCIPAL (HERO SECTION) -->
+  <section id="inicio" class="bg-slate-50 border-b border-slate-200 py-14 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+
+        <div class="lg:col-span-7 space-y-5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+            Santa Ana, El Salvador • Fibra Óptica
+          </p>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-brand-dark leading-tight">
+            Conexión de Fibra Óptica Real y Estable en Santa Ana
+          </h1>
+
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Navega, trabaja y juega sin caídas. Internet residencial de alta velocidad y enlaces dedicados empresariales con soporte local.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+            <a href="#planes"
+               class="inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-primary text-white font-semibold px-6 py-3.5 rounded-lg transition-colors text-sm sm:text-base">
+              <span>Ver Planes</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+
+            <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20quisiera%20consultar%20si%20tienen%20cobertura%20en%20mi%20zona."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-semibold px-6 py-3.5 rounded-lg transition-colors text-sm sm:text-base">
+              <i data-lucide="message-circle" class="w-4 h-4 text-whatsapp-500"></i>
+              <span>Consultar Cobertura por WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 text-center shadow-sm">
+            <img src="LOGO_page-0001.jpg" alt="Internet Salvadoreño" class="max-h-48 w-auto mx-auto object-contain" />
+            <p class="mt-4 text-sm font-medium text-slate-600">
+              Fibra óptica residencial y enlaces dedicados en Santa Ana
+            </p>
+            <p class="mt-1 text-xs text-slate-500">
+              Atención directa al 7955-4465 • XCFP+3RC, Santa Ana
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. BENEFICIOS / ¿POR QUÉ ELEGIRNOS? -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-brand-dark">¿Por qué elegirnos?</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Servicio enfocado en estabilidad, megas reales y acompañamiento cercano en Santa Ana.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="border border-slate-200 rounded-xl p-6 bg-white">
+          <i data-lucide="cable" class="w-5 h-5 text-brand-accent mb-3"></i>
+          <h3 class="font-display font-bold text-base text-brand-dark">100% Fibra Óptica</h3>
+          <p class="text-slate-600 text-sm mt-1.5 leading-relaxed">
+            Mayor velocidad y menor latencia.
+          </p>
+        </div>
+
+        <div class="border border-slate-200 rounded-xl p-6 bg-white">
+          <i data-lucide="gauge" class="w-5 h-5 text-brand-accent mb-3"></i>
+          <h3 class="font-display font-bold text-base text-brand-dark">Velocidad Garantizada</h3>
+          <p class="text-slate-600 text-sm mt-1.5 leading-relaxed">
+            Recibes exactamente los megas que contratas.
+          </p>
+        </div>
+
+        <div class="border border-slate-200 rounded-xl p-6 bg-white">
+          <i data-lucide="check-circle" class="w-5 h-5 text-brand-accent mb-3"></i>
+          <h3 class="font-display font-bold text-base text-brand-dark">Estabilidad Total</h3>
+          <p class="text-slate-600 text-sm mt-1.5 leading-relaxed">
+            Conexión constante sin interrupciones ni caídas frecuentes.
+          </p>
+        </div>
+
+        <div class="border border-slate-200 rounded-xl p-6 bg-white">
+          <i data-lucide="wrench" class="w-5 h-5 text-brand-accent mb-3"></i>
+          <h3 class="font-display font-bold text-base text-brand-dark">Soporte Técnico Local</h3>
+          <p class="text-slate-600 text-sm mt-1.5 leading-relaxed">
+            Atención rápida y directa en Santa Ana.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CATÁLOGO DE PLANES -->
+  <section id="planes" class="py-16 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-brand-dark">Planes de Servicio</h2>
+          <p class="text-slate-600 mt-1 text-sm sm:text-base">
+            Opciones residenciales de fibra óptica y enlaces dedicados para empresas.
+          </p>
+        </div>
+
+        <div class="inline-flex bg-white border border-slate-200 rounded-lg p-1 self-start">
+          <button id="tab-btn-residencial" onclick="switchTab('residencial')"
+                  class="px-4 py-2 rounded-md text-sm font-semibold bg-brand-dark text-white transition-colors">
+            Fibra Residencial
+          </button>
+          <button id="tab-btn-dedicado" onclick="switchTab('dedicado')"
+                  class="px-4 py-2 rounded-md text-sm font-semibold text-slate-600 hover:text-brand-dark transition-colors">
+            Internet Dedicado
+          </button>
+        </div>
+      </div>
+
+      <!-- Planes Residenciales -->
+      <div id="panel-residencial" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase text-slate-500">Básico</p>
+            <p class="font-display font-extrabold text-2xl text-brand-dark mt-2">[10 Mbps]</p>
+            <p class="font-display font-bold text-lg text-brand-accent mt-1">[consulta]</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li>• Wi-Fi de doble banda</li>
+              <li>• Navegación ilimitada</li>
+              <li>• Instalación rápida</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20me%20interesa%20el%20plan%20Residencial%20B%C3%A1sico."
+             target="_blank" rel="noopener noreferrer"
+             class="mt-6 block text-center bg-brand-dark hover:bg-brand-primary text-white text-sm font-semibold py-2.5 rounded-lg transition-colors">
+            Contratar por WhatsApp
+          </a>
+        </div>
+<div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase text-slate-500">Básico</p>
+            <p class="font-display font-extrabold text-2xl text-brand-dark mt-2">[30 Mbps]</p>
+            <p class="font-display font-bold text-lg text-brand-accent mt-1">[consulta]</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li>• Wi-Fi de doble banda</li>
+              <li>• Navegación ilimitada</li>
+              <li>• Instalación rápida</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20me%20interesa%20el%20plan%20Residencial%20B%C3%A1sico."
+             target="_blank" rel="noopener noreferrer"
+             class="mt-6 block text-center bg-brand-dark hover:bg-brand-primary text-white text-sm font-semibold py-2.5 rounded-lg transition-colors">
+            Contratar por WhatsApp
+          </a>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase text-slate-500">Hogar Plus</p>
+            <p class="font-display font-extrabold text-2xl text-brand-dark mt-2">[50 Mbps]</p>
+            <p class="font-display font-bold text-lg text-brand-accent mt-1">[consulta]</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li>• Wi-Fi de doble banda</li>
+              <li>• Navegación ilimitada</li>
+              <li>• Instalación rápida</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20me%20interesa%20el%20plan%20Hogar%20Plus."
+             target="_blank" rel="noopener noreferrer"
+             class="mt-6 block text-center bg-brand-dark hover:bg-brand-primary text-white text-sm font-semibold py-2.5 rounded-lg transition-colors">
+            Contratar por WhatsApp
+          </a>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase text-slate-500">Gamer / Streaming</p>
+            <p class="font-display font-extrabold text-2xl text-brand-dark mt-2">[100 Mbps]</p>
+            <p class="font-display font-bold text-lg text-brand-accent mt-1">[consulta]</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li>• Wi-Fi de doble banda</li>
+              <li>• Navegación ilimitada</li>
+              <li>• Instalación rápida</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20me%20interesa%20el%20plan%20Gamer%20/%20Streaming."
+             target="_blank" rel="noopener noreferrer"
+             class="mt-6 block text-center bg-brand-dark hover:bg-brand-primary text-white text-sm font-semibold py-2.5 rounded-lg transition-colors">
+            Contratar por WhatsApp
+          </a>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase text-slate-500">Ultra</p>
+            <p class="font-display font-extrabold text-2xl text-brand-dark mt-2">[150 Mbps]</p>
+            <p class="font-display font-bold text-lg text-brand-accent mt-1">[consulta]</p>
+            <ul class="mt-4 space-y-2 text-sm text-slate-600 border-t border-slate-100 pt-4">
+              <li>• Wi-Fi de doble banda</li>
+              <li>• Navegación ilimitada</li>
+              <li>• Instalación rápida</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20me%20interesa%20el%20plan%20Ultra."
+             target="_blank" rel="noopener noreferrer"
+             class="mt-6 block text-center bg-brand-dark hover:bg-brand-primary text-white text-sm font-semibold py-2.5 rounded-lg transition-colors">
+            Contratar por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Internet Dedicado -->
+      <div id="panel-dedicado" class="hidden bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <h3 class="font-display font-bold text-2xl text-brand-dark">
+              Internet Dedicado para Empresas y Negocios
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Conexión exclusiva de fibra óptica pensada para operaciones comerciales, oficinas y negocios que requieren continuidad y respuesta directa.
+            </p>
+            <ul class="grid sm:grid-cols-2 gap-3 text-sm text-slate-700 pt-2">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Enlaces simétricos 1:1</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Dirección IP fija</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Baja latencia</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Soporte prioritario 24/7</li>
+            </ul>
+          </div>
+          <div class="lg:col-span-4 lg:text-right">
+            <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20deseo%20solicitar%20una%20cotizaci%C3%B3n%20personalizada%20de%20Internet%20Dedicado."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 bg-brand-dark hover:bg-brand-primary text-white font-semibold px-5 py-3.5 rounded-lg text-sm transition-colors">
+              <span>Solicitar Cotización Personalizada</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ZONA DE COBERTURA -->
+  <section id="cobertura" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 space-y-4">
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-brand-dark">Zona de Cobertura en Santa Ana</h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Contamos con cobertura en Santa Ana, incluyendo sectores como alrededores de PriceSmart, zonas céntricas y áreas residenciales.
+          </p>
+        </div>
+
+        <div class="lg:col-span-6">
+          <form onsubmit="consultarCoberturaWhatsApp(event)" class="bg-slate-50 border border-slate-200 rounded-xl p-6 space-y-4">
+            <label for="zona-input" class="block text-sm font-semibold text-brand-dark">
+              Escribe tu colonia o dirección en Santa Ana
+            </label>
+            <input type="text" id="zona-input" required
+                   placeholder="Ej. Cerca de PriceSmart, centro, residencial..."
+                   class="w-full px-4 py-2.5 rounded-lg bg-white border border-slate-300 text-sm focus:outline-none focus:border-brand-accent" />
+            <button type="submit"
+                    class="w-full inline-flex items-center justify-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-semibold py-3 rounded-lg text-sm transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Consultar Cobertura por WhatsApp</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONIOS DE CLIENTES REALES -->
+  <section id="opiniones" class="py-16 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-brand-dark mb-8">Opiniones de Clientes</h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+          <div class="text-amber-500 text-sm mb-3" aria-label="5 estrellas">★★★★★</div>
+          <p class="text-slate-700 text-sm leading-relaxed">
+            "Excelente servicio, el internet no se cae y es muy estable, vivo por PriceSmart y la recepción es muy buena."
+          </p>
+          <p class="mt-4 font-semibold text-sm text-brand-dark">Joshua Imanol Alfaro Aguilar</p>
+        </article>
+
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+          <div class="text-amber-500 text-sm mb-3" aria-label="5 estrellas">★★★★★</div>
+          <p class="text-slate-700 text-sm leading-relaxed">
+            "En verdad es muy buen internet, dan la velocidad que ofrecen. No he tenido mejor experiencia, los recomiendo."
+          </p>
+          <p class="mt-4 font-semibold text-sm text-brand-dark">Edwin Alfaro</p>
+        </article>
+
+        <article class="bg-white border border-slate-200 rounded-xl p-6">
+          <div class="text-amber-500 text-sm mb-3" aria-label="5 estrellas">★★★★★</div>
+          <p class="text-slate-700 text-sm leading-relaxed">
+            "El servicio de fibra es mejor que el que he tenido; antes tenía uno muy conocido que no llena expectativas."
+          </p>
+          <p class="mt-4 font-semibold text-sm text-brand-dark">Yohanna Elizabeth Aguilar Solis</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACTO Y UBICACIÓN -->
+  <section id="contacto" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10">
+
+        <div class="lg:col-span-6 space-y-5">
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-brand-dark">Contacto y Ubicación</h2>
+
+          <div class="space-y-2 text-sm text-slate-700">
+            <p>
+              <strong>Teléfono / WhatsApp:</strong>
+              <a href="https://wa.me/50379554465" target="_blank" rel="noopener noreferrer" class="text-brand-accent underline">
+                +503 7955-4465
+              </a>
+            </p>
+            <p>
+              <strong>Ubicación:</strong> Santa Ana, El Salvador (Referencia Plus Code: XCFP+3RC, Santa Ana)
+            </p>
+          </div>
+
+          <div>
+            <a href="https://www.google.com/maps/search/?api=1&query=XCFP%2B3RC%2C+Santa+Ana"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 border border-slate-300 hover:bg-slate-50 text-slate-800 text-sm font-semibold px-4 py-2 rounded-lg transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-accent"></i>
+              <span>Cómo llegar</span>
+            </a>
+          </div>
+
+          <div class="rounded-xl overflow-hidden border border-slate-200 h-56">
+            <iframe
+              title="Mapa de ubicación XCFP+3RC, Santa Ana"
+              src="https://maps.google.com/maps?q=XCFP%2B3RC%2C%20Santa%20Ana%2C%20El%20Salvador&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              class="w-full h-full border-0"
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <form onsubmit="enviarContactoWhatsApp(event)" class="bg-slate-50 border border-slate-200 rounded-xl p-6 space-y-4">
+            <h3 class="font-display font-bold text-lg text-brand-dark">Formulario rápido de contacto</h3>
+
+            <div>
+              <label for="nombre" class="block text-sm font-medium text-slate-700 mb-1">Nombre</label>
+              <input type="text" id="nombre" required placeholder="Tu nombre completo"
+                     class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm focus:outline-none focus:border-brand-accent" />
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="telefono" class="block text-sm font-medium text-slate-700 mb-1">Teléfono</label>
+                <input type="tel" id="telefono" required placeholder="Ej. 7955-4465"
+                       class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm focus:outline-none focus:border-brand-accent" />
+              </div>
+
+              <div>
+                <label for="tipo-servicio" class="block text-sm font-medium text-slate-700 mb-1">Tipo de servicio</label>
+                <select id="tipo-servicio" class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm focus:outline-none focus:border-brand-accent">
+                  <option value="Residencial">Residencial</option>
+                  <option value="Dedicado">Dedicado</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="direccion" class="block text-sm font-medium text-slate-700 mb-1">Dirección</label>
+              <textarea id="direccion" rows="3" required placeholder="Colonia, calle o referencia en Santa Ana"
+                        class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-slate-300 text-sm focus:outline-none focus:border-brand-accent"></textarea>
+            </div>
+
+            <button type="submit"
+                    class="w-full bg-brand-dark hover:bg-brand-primary text-white font-semibold py-3 rounded-lg text-sm transition-colors">
+              Enviar por WhatsApp
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER Y BOTÓN FLOTANTE -->
+  <footer class="bg-slate-900 text-slate-300 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+        <div class="space-y-3">
+          <img src="LOGO_page-0001.jpg" alt="Internet Salvadoreño" class="h-12 w-auto bg-white p-1.5 rounded" />
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Internet Salvadoreño ofrece fibra óptica residencial y enlaces dedicados en Santa Ana, El Salvador.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-display font-bold text-white text-sm mb-3">Enlaces rápidos</h4>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#inicio" class="hover:text-white">Inicio</a></li>
+            <li><a href="#planes" onclick="switchTab('residencial')" class="hover:text-white">Planes Residenciales</a></li>
+            <li><a href="#planes" onclick="switchTab('dedicado')" class="hover:text-white">Internet Dedicado</a></li>
+            <li><a href="#cobertura" class="hover:text-white">Cobertura</a></li>
+            <li><a href="#opiniones" class="hover:text-white">Opiniones</a></li>
+            <li><a href="#contacto" class="hover:text-white">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="space-y-2 text-sm text-slate-400">
+          <h4 class="font-display font-bold text-white text-sm mb-3">Contacto</h4>
+          <p>Teléfono: <a href="tel:+50379554465" class="hover:text-white">7955-4465</a></p>
+          <p>Ubicación: XCFP+3RC, Santa Ana</p>
+        </div>
+      </div>
+
+      <p class="pt-6 text-xs text-slate-500 text-center sm:text-left">
+        © <span id="year"></span> Internet Salvadoreño. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/50379554465?text=Hola%20Internet%20Salvadore%C3%B1o,%20quisiera%20m%C3%A1s%20informaci%C3%B3n."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="WhatsApp Internet Salvadoreño"
+     class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 bg-whatsapp-500 hover:bg-whatsapp-600 text-white font-semibold text-sm px-4 py-3 rounded-full shadow-lg transition-colors">
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(el => {
+      el.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    function switchTab(tab) {
+      const btnRes = document.getElementById('tab-btn-residencial');
+      const btnDed = document.getElementById('tab-btn-dedicado');
+      const panelRes = document.getElementById('panel-residencial');
+      const panelDed = document.getElementById('panel-dedicado');
+
+      if (tab === 'residencial') {
+        panelRes.classList.remove('hidden');
+        panelDed.classList.add('hidden');
+        btnRes.className = 'px-4 py-2 rounded-md text-sm font-semibold bg-brand-dark text-white transition-colors';
+        btnDed.className = 'px-4 py-2 rounded-md text-sm font-semibold text-slate-600 hover:text-brand-dark transition-colors';
+      } else {
+        panelDed.classList.remove('hidden');
+        panelRes.classList.add('hidden');
+        btnDed.className = 'px-4 py-2 rounded-md text-sm font-semibold bg-brand-dark text-white transition-colors';
+        btnRes.className = 'px-4 py-2 rounded-md text-sm font-semibold text-slate-600 hover:text-brand-dark transition-colors';
+      }
+    }
+
+    function consultarCoberturaWhatsApp(e) {
+      e.preventDefault();
+      const zona = document.getElementById('zona-input').value.trim();
+      if (!zona) return;
+      const texto = `Hola Internet Salvadoreño, quiero consultar cobertura en Santa Ana: ${zona}`;
+      window.open(`https://wa.me/50379554465?text=${encodeURIComponent(texto)}`, '_blank');
+    }
+
+    function enviarContactoWhatsApp(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const telefono = document.getElementById('telefono').value.trim();
+      const servicio = document.getElementById('tipo-servicio').value;
+      const direccion = document.getElementById('direccion').value.trim();
+
+      const texto = `Hola Internet Salvadoreño:\nNombre: ${nombre}\nTeléfono: ${telefono}\nServicio: ${servicio}\nDirección: ${direccion}`;
+      window.open(`https://wa.me/50379554465?text=${encodeURIComponent(texto)}`, '_blank');
+    }
+  </script>
+</body>
+</html>
